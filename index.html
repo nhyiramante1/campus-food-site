@@ -1,0 +1,344 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Knights Deserve Better · Better food at Calvin</title>
+  <meta name="description" content="A student-led, constructive campaign for more variety, flexible hours, and a real feedback loop in Calvin University dining.">
+  <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@400..700&amp;family=Geist+Mono:wght@400;500&amp;display=swap">
+
+  <link rel="stylesheet" href="css/tokens.css">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/layout.css">
+  <link rel="stylesheet" href="css/header.css">
+  <link rel="stylesheet" href="css/hero.css">
+  <link rel="stylesheet" href="css/cards.css">
+  <link rel="stylesheet" href="css/voices.css">
+  <link rel="stylesheet" href="css/asks.css">
+  <link rel="stylesheet" href="css/form.css">
+  <link rel="stylesheet" href="css/footer.css">
+
+  <!-- Loaded without defer so the saved theme is applied before first paint. -->
+  <script src="js/theme.js"></script>
+  <script src="js/join-form.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="container site-header__inner">
+      <a class="brand" href="#top" aria-label="Knights Deserve Better, back to top">
+        <svg class="brand__mark" viewBox="0 0 32 32" aria-hidden="true">
+          <circle cx="16" cy="16" r="13" fill="none" stroke="currentColor" stroke-width="2"/>
+          <circle cx="16" cy="16" r="8" fill="none" stroke="currentColor" stroke-width="1.5" opacity="0.5"/>
+          <path d="M16 21c0-5 2.5-8.5 6.5-10-.5 4.5-3 8-6.5 10Z" fill="currentColor"/>
+        </svg>
+        <span class="brand__name">Knights Deserve Better</span>
+      </a>
+
+      <nav class="site-nav" aria-label="Sections">
+        <ul class="site-nav__list">
+          <li><a href="#problem">The Problem</a></li>
+          <li><a href="#voices">Voices</a></li>
+          <li><a href="#asks">Our Asks</a></li>
+          <li><a href="#join">Join</a></li>
+        </ul>
+      </nav>
+
+      <button class="theme-toggle" type="button" aria-pressed="false">
+        <span class="visually-hidden">Dark theme</span>
+        <svg class="theme-toggle__icon theme-toggle__icon--moon" viewBox="0 0 24 24" aria-hidden="true">
+          <path d="M20 14.5A8 8 0 0 1 9.5 4 8 8 0 1 0 20 14.5Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/>
+        </svg>
+        <svg class="theme-toggle__icon theme-toggle__icon--sun" viewBox="0 0 24 24" aria-hidden="true">
+          <circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="1.8"/>
+          <path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+        </svg>
+      </button>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero" id="top" aria-labelledby="hero-title">
+      <div class="container hero__inner">
+        <div class="hero__content">
+          <p class="eyebrow">A student campaign · Calvin University</p>
+          <h1 id="hero-title">Good food makes a <em>better</em> Calvin.</h1>
+          <p class="hero__lede">
+            We eat in the dining hall every day, and we're grateful for the people who feed us.
+            We want to work with Calvin Dining on more variety, more flexible hours, and a real way
+            for students to be heard.
+          </p>
+          <div class="hero__actions">
+            <a class="button button--primary" href="#join">Join the table</a>
+            <a class="button button--ghost" href="#asks">Read our asks</a>
+          </div>
+        </div>
+
+        <div class="hero__media media-frame">
+          <img src="images/hero.svg" width="1600" height="1000"
+               alt="Illustration of a table seen from above, set with grain bowls, greens, and fresh bread.">
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="problem" aria-labelledby="problem-title">
+      <div class="container">
+        <header class="section__header">
+          <p class="section-label">01 · The problem</p>
+          <h2 id="problem-title">What we hear at every table</h2>
+          <p class="section__intro">
+            None of this is anyone's fault. It's what builds up when students and dining services
+            rarely get the chance to talk.
+          </p>
+        </header>
+
+        <ul class="problem-grid" role="list">
+          <li class="problem-card problem-card--sage">
+            <svg class="problem-card__icon" viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M5 19c0-8 5-13 14-14-1 9-6 14-14 14Zm0 0 7-7" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+            <h3>Few plant-based mains</h3>
+            <p>Vegetarian and vegan students often build a meal from the salad bar and sides
+              instead of choosing a real entrée.</p>
+          </li>
+          <li class="problem-card problem-card--periwinkle">
+            <svg class="problem-card__icon" viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M4 12a8 8 0 0 1 14-5.3M20 12a8 8 0 0 1-14 5.3M18 3v4h-4M6 21v-4h4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+            <h3>A predictable rotation</h3>
+            <p>By mid-semester, plenty of students can guess the day of the week from what's
+              on the hot line.</p>
+          </li>
+          <li class="problem-card problem-card--peach">
+            <svg class="problem-card__icon" viewBox="0 0 24 24" aria-hidden="true">
+              <circle cx="12" cy="12" r="8.5" fill="none" stroke="currentColor" stroke-width="1.8"/>
+              <path d="M12 7.5V12l3 2" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+            </svg>
+            <h3>Hours that miss busy schedules</h3>
+            <p>Labs, practices, and evening jobs can run past closing, leaving the grab-and-go
+              cooler or nothing at all.</p>
+          </li>
+          <li class="problem-card problem-card--butter">
+            <svg class="problem-card__icon" viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M4 5h16v11H9l-5 4V5Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/>
+              <path d="M8 9.5h8M8 12.5h5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+            </svg>
+            <h3>No clear place for feedback</h3>
+            <p>Students talk about the food constantly, but there's no simple, visible way for
+              those ideas to reach the people planning the menu.</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section" id="voices" aria-labelledby="voices-title">
+      <div class="container">
+        <header class="section__header">
+          <p class="section-label">02 · Voices</p>
+          <h2 id="voices-title">In students' words</h2>
+          <p class="placeholder-note">Illustrative placeholders, not survey results.</p>
+        </header>
+
+        <div class="voices-grid">
+          <figure class="quote-card">
+            <blockquote>
+              <p>“I love the people who work the line. I just wish there were a vegetarian main
+                that wasn't pasta four nights a week.”</p>
+            </blockquote>
+            <figcaption>Junior · Nursing</figcaption>
+          </figure>
+          <figure class="quote-card">
+            <blockquote>
+              <p>“Practice ends at 7:30. By the time I get to the dining hall, it's whatever's
+                left in the cooler.”</p>
+            </blockquote>
+            <figcaption>Sophomore · Student athlete</figcaption>
+          </figure>
+          <figure class="quote-card">
+            <blockquote>
+              <p>“If there were a comment card that someone actually answered, I'd fill one out
+                every week.”</p>
+            </blockquote>
+            <figcaption>Senior · Computer Science</figcaption>
+          </figure>
+        </div>
+
+        <dl class="stats">
+          <div class="stat">
+            <dt>of students would eat on campus more with more variety</dt>
+            <dd>3 in 5</dd>
+          </div>
+          <div class="stat">
+            <dt>typical end of evening labs and practices</dt>
+            <dd>7:30 pm</dd>
+          </div>
+          <div class="stat">
+            <dt>simple, visible feedback channel is all we're asking to start</dt>
+            <dd>1</dd>
+          </div>
+        </dl>
+      </div>
+    </section>
+
+    <section class="section" id="asks" aria-labelledby="asks-title">
+      <div class="container asks">
+        <div class="asks__content">
+          <header class="section__header">
+            <p class="section-label">03 · Our asks</p>
+            <h2 id="asks-title">Five things we're asking for</h2>
+          </header>
+
+          <div class="reading-body">
+            <p>These are small, concrete changes. Each one could be piloted for a semester and
+              measured, and we'll help gather student feedback on every one of them.</p>
+          </div>
+
+          <ol class="asks-list" role="list">
+            <li>
+              <h3>A daily plant-based entrée</h3>
+              <p>One full vegetarian or vegan main on the hot line at every lunch and dinner.</p>
+            </li>
+            <li>
+              <h3>A longer menu rotation</h3>
+              <p>A cycle of at least three weeks, plus one student-requested dish each month.</p>
+            </li>
+            <li>
+              <h3>A late-evening option</h3>
+              <p>A hot to-go meal until 9 pm for students with evening labs, practices, and jobs.</p>
+            </li>
+            <li>
+              <h3>A visible feedback loop</h3>
+              <p>A QR-code form at every station and a monthly “you said, we did” board by the
+                entrance.</p>
+            </li>
+            <li>
+              <h3>A student dining council</h3>
+              <p>A small group of students who meet with Calvin Dining each semester to talk
+                menus and pilots.</p>
+            </li>
+          </ol>
+        </div>
+
+        <div class="asks__media media-frame">
+          <img src="images/table.svg" width="1200" height="1500" loading="lazy"
+               alt="Illustration of students sharing a meal together at a long dining-hall table.">
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="join" aria-labelledby="join-title">
+      <div class="container">
+        <header class="section__header">
+          <p class="section-label">04 · Join</p>
+          <h2 id="join-title">Pull up a chair</h2>
+          <p class="section__intro">
+            Add your name to show support and tell us what you'd change. We'll bring the results
+            to Calvin Dining.
+          </p>
+        </header>
+
+        <div class="join">
+          <form class="join-form" action="#join" method="get">
+            <fieldset class="join-form__fields">
+              <legend class="visually-hidden">Your details</legend>
+
+              <div class="field">
+                <label for="name">Name</label>
+                <input id="name" name="name" type="text" autocomplete="name">
+              </div>
+
+              <div class="field">
+                <label for="email">Calvin email <span class="field__required">(required)</span></label>
+                <input id="email" name="email" type="email" autocomplete="email" required
+                       placeholder="abc12@calvin.edu">
+              </div>
+
+              <div class="field">
+                <label for="year">Class year</label>
+                <select id="year" name="year">
+                  <option value="">Choose one</option>
+                  <option>First-year</option>
+                  <option>Sophomore</option>
+                  <option>Junior</option>
+                  <option>Senior</option>
+                  <option>Graduate or other</option>
+                </select>
+              </div>
+
+              <div class="field field--full">
+                <label for="change">What's one thing you'd change?</label>
+                <textarea id="change" name="change" rows="4"></textarea>
+              </div>
+
+              <div class="field field--full field--check">
+                <input id="consent" name="consent" type="checkbox">
+                <label for="consent">It's okay to share my comment anonymously with Calvin Dining.</label>
+              </div>
+            </fieldset>
+
+            <div class="join-form__footer">
+              <button class="button button--primary" type="submit">Add my name</button>
+              <p class="join-form__status" role="status"></p>
+            </div>
+            <p class="placeholder-note">Class project demo: submissions are not stored.</p>
+          </form>
+
+          <aside class="join__aside" aria-labelledby="sources-title">
+            <div class="join__media media-frame">
+              <img src="images/join.svg" width="1200" height="900" loading="lazy"
+                   alt="Illustration of a hand dropping a handwritten comment card into a box beside a food tray.">
+            </div>
+            <h3 id="sources-title">Go straight to the source</h3>
+            <ul class="link-list" role="list">
+              <li><a href="https://calvin.edu/dining-services">Calvin Dining Services</a></li>
+              <li><a href="https://calvin.edu/dining-services/dining-locations-and-hours">Dining locations and hours</a></li>
+              <li><a href="https://calvin.edu/dining-services/contact-us">Contact the Dining Services office</a></li>
+              <li><a href="https://calvin.edu/student-organizations/student-senate">Calvin Student Senate</a></li>
+            </ul>
+          </aside>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer__about">
+          <p class="brand__name">Knights Deserve Better</p>
+          <p>A student-led campaign for better food at Calvin University. Not affiliated with or
+            endorsed by Calvin University or Calvin Dining Services.</p>
+        </div>
+
+        <nav aria-label="Footer">
+          <h2 class="footer__heading">Sections</h2>
+          <ul class="footer__list" role="list">
+            <li><a href="#problem">The Problem</a></li>
+            <li><a href="#voices">Voices</a></li>
+            <li><a href="#asks">Our Asks</a></li>
+            <li><a href="#join">Join</a></li>
+          </ul>
+        </nav>
+
+        <div>
+          <h2 class="footer__heading">About this site</h2>
+          <ul class="footer__list" role="list">
+            <li>Quotes and figures are illustrative placeholders.</li>
+            <li>Illustrations by Nhyira Mante.</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer__bottom">
+        <p>© 2026 Nhyira Mante</p>
+        <p>Built for Web Development · Calvin University</p>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
