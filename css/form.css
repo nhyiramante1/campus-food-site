@@ -1,0 +1,143 @@
+/* "Join" section: sign-up form beside an aside of real Calvin links. */
+
+.join {
+  display: grid;
+  gap: var(--space-6);
+  align-items: start;
+}
+
+@media (min-width: 56rem) {
+  .join {
+    grid-template-columns: 1.4fr 1fr;
+  }
+}
+
+.join-form {
+  display: grid;
+  gap: var(--space-5);
+  padding: var(--space-6);
+  border: var(--hairline) solid var(--border);
+  border-radius: var(--radius-lg);
+  background-color: var(--card);
+  box-shadow: var(--shadow-sm);
+}
+
+.join-form__fields {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(14rem, 100%), 1fr));
+  gap: var(--space-4);
+  min-width: 0;
+  padding: 0;
+  border: 0;
+}
+
+.field {
+  display: grid;
+  align-content: start;
+  gap: var(--space-2);
+}
+
+.field--full {
+  grid-column: 1 / -1;
+}
+
+.field label {
+  font-size: var(--text-sm);
+  font-weight: 550;
+}
+
+.field__required {
+  color: var(--muted-foreground);
+  font-weight: 400;
+}
+
+.field input,
+.field select,
+.field textarea {
+  width: 100%;
+  padding: 0.65em 0.85em;
+  border: var(--hairline) solid var(--border);
+  border-radius: var(--radius);
+  background-color: var(--background);
+  transition: border-color 150ms ease;
+}
+
+.field input:hover,
+.field select:hover,
+.field textarea:hover {
+  border-color: var(--ring);
+}
+
+.field textarea {
+  min-height: 7.5rem;
+  resize: vertical;
+}
+
+.field--check {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--space-3);
+}
+
+.field--check input {
+  width: 1.1rem;
+  height: 1.1rem;
+  margin-top: 0.2em;
+  flex-shrink: 0;
+  accent-color: var(--primary);
+}
+
+.field--check label {
+  font-weight: 400;
+}
+
+.join-form__footer {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-4);
+}
+
+.join-form__status {
+  color: var(--primary);
+  font-weight: 600;
+}
+
+.join__aside {
+  display: grid;
+  gap: var(--space-4);
+}
+
+.join__media {
+  aspect-ratio: 4 / 3;
+  background-color: var(--tone-peach-bg);
+}
+
+.link-list {
+  display: grid;
+  gap: var(--space-2);
+  padding: 0;
+  list-style: none;
+}
+
+.link-list a {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: var(--space-3) var(--space-4);
+  border: var(--hairline) solid var(--border);
+  border-radius: var(--radius);
+  background-color: var(--card);
+  font-size: var(--text-sm);
+  text-decoration: none;
+  transition: border-color 150ms ease;
+}
+
+.link-list a::after {
+  content: "↗";
+  color: var(--muted-foreground);
+}
+
+.link-list a:hover {
+  border-color: var(--primary);
+}
