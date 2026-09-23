@@ -152,30 +152,86 @@ explain what the browser is doing and why that choice was made. That was probabl
 part of studying the finished project against the learning objectives.
 
 ## Prompts
-1 · Frame
+
+**1 · Frame**
+
+```text
 I'm building a Web Development assignment graded on these SLOs: [paste]. Treat each SLO as an
 acceptance criterion: for each one, tell me the specific, visible evidence a grader would
 look for. Constraints: plain HTML/CSS/JS, no frameworks or build step, max 2 hours of build time.
-2 · Content
+```
+
+**2 · Content**
+
+```text
 Topic: a static site advocating for better food at Calvin's dining hall. Audience: students
 and dining staff. Tone: constructive, not complaining. Propose a single-page outline that
 persuades (problem → evidence → specific asks → call to action). Any quotes or stats must be
 clearly labelled placeholders, and every external link must be verified, not guessed.
-3 · Aesthetic
+```
+
+**3 · Aesthetic**
+
+```text
 Match my style from github.com/nhyiramante1/nhyira-os. Read frontend/src/styles/globals.css
 and pull out the actual tokens (colors, fonts, grid background, radii, card tones). Rebuild
 them as hand-written CSS custom properties, not Tailwind, so the box-model work is visible.
-4 · Architecture
+```
+
+**4 · Architecture**
+
+```text
 Plan the file structure: one CSS file per component (tokens → base → layout → components),
 one JS file per behavior. For each SLO, name which file(s) will show it off.
-5 · Decisions
+```
+
+**5 · Decisions**
+
+```text
 Ask me about anything that's a matter of taste (tone, image source, hero layout, dark mode,
 call to action). Where two options are close, build both and show me screenshots at desktop
 and mobile before deleting the loser.
-6 · Verify
+```
+
+**6 · Verify**
+
+```text
 When done: W3C HTML + CSS validators to 0 errors, check for horizontal scroll at
 375/768/1280/1600px, keyboard tab order, and edge cases (invalid form input, blocked
 localStorage). Record everything in TESTING.md and map SLOs to evidence in the README.
+```
+
+**7 · Illustrations (used with ChatGPT image generation)**
+
+```text
+Create a set of 3 illustrations for a student campaign website about better dining-hall food.
+They must look like one cohesive series: same style, palette, line quality, and lighting.
+
+STYLE (apply to all 3):
+Flat editorial illustration with soft, rounded shapes and minimal detail. Subtle paper-grain
+texture. Calm, warm, optimistic mood. Palette: muted sage green (#5f7d5c, #9fb68f), warm cream
+(#f6efe2, #fdfaf3), soft peach (#f2b99a, #e88e6d), periwinkle (#cbd2ed, #7b86b8), and a touch
+of butter yellow (#e4d7ae). No harsh blacks, no gradients, no photorealism.
+NO text, letters, numbers, logos, signage, or school branding anywhere.
+
+IMAGE 1 (hero), landscape 1600×1000 (16:10):
+A bright dining table seen from directly above, set with colorful fresh food: a sectioned grain
+bowl, a plate of greens with cherry tomatoes, warm bread on a wooden board, a cup of coffee, and a
+few scattered herb leaves. Keep all the important objects inside the central 75% of the width,
+because the edges will be cropped on some screens. Generous cream tabletop space around the dishes.
+
+IMAGE 2 (table), portrait 1200×1500 (4:5):
+Three or four college students of different backgrounds sharing a meal together at a long
+dining-hall table, seen from slightly above, relaxed and talking. Simple faceless or minimal-feature
+figures. Plates of varied, colorful food on the table. Soft periwinkle wall with arched windows in
+the background.
+
+IMAGE 3 (join), landscape 1200×900 (4:3):
+A hand dropping a small handwritten comment card into a sage-green suggestion box, beside a cafeteria
+tray holding a bowl and a plate of food. Soft peach background. The card has scribble lines only,
+with no readable words.
+```
+
 ## About the site
 
 A single-page static site for a constructive, student-led campaign for better food at the Calvin
@@ -230,6 +286,7 @@ TESTING.md      validator results and test checklist
 ## Content notes
 
 - Student quotes and statistics are **illustrative placeholders**, labelled on the page.
+- Illustrations were generated with ChatGPT (prompt 7 above) and converted to WebP.
 - Not affiliated with or endorsed by Calvin University or Calvin Dining Services.
 - Visual style follows my personal site
   ([nhyira-os](https://github.com/nhyiramante1/nhyira-os)): cream and sage palette, Geist type.
