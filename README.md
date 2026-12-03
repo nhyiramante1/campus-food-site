@@ -1,14 +1,21 @@
 # Knights Deserve Better
 
+A one-page site arguing for better campus food, with a light and dark theme and a demo join form. Plain HTML, CSS and JavaScript.
+
+Built for a Web Development course taught by Prof. Victor Norman, Calvin University, Fall 2026.
+Starter code by Prof. Victor Norman: an empty repository. My work: the site, its design tokens and component styles, the scripts and the testing notes, directed and reviewed by me with Claude Code (the prompts and process are below).
+
+![The site](images/hero.webp)
+
 Nhyira Mante
 
-## What AI did you use?
+## AI tools used
 
 Claude Code (the Code tab in the Claude desktop app). I used Claude Sonnet 5 for the first
 conversation about the SLOs and the site's content, then switched to Claude Opus 5.5 for planning
 and building. Claude Code's plan mode was used to agree on a plan before any code was written.
 
-## How did it do?
+## How the AI did
 
 Mostly well. It treated the SLOs as acceptance criteria and mapped each one to something a
 grader can check. It read my personal site's stylesheet to match my aesthetic, and it asked me
@@ -28,7 +35,7 @@ It wasn't perfect:
 
 It caught and fixed its own mistakes, but its work still needed checking.
 
-## When you studied the HTML, CSS, and JavaScript, what did you learn?
+## What I learned from the HTML, CSS and JavaScript
 
 ### Design tokens and `:root`
 
@@ -271,17 +278,6 @@ js/
 images/         illustrations + favicon
 TESTING.md      validator results and test checklist
 ```
-
-## How the site meets the SLOs
-
-| SLO | Where to look |
-|---|---|
-| **Q1**: readable code | Consistent 2-space indent. BEM-style class names (`.problem-card__icon`, `.hero__media`). All colors and sizes are named tokens in `tokens.css`. Comments only explain *why* (e.g. the header's transparent border, `column-reverse` on stats). |
-| **Q2**: modularization | One stylesheet per component, loaded in cascade order (tokens → base → layout → components). One JS file per behavior, each in its own scope. Shared building blocks (`.button`, `.media-frame`, `.section-label`) are reused rather than repeated. |
-| **Q3**: testing | `TESTING.md`: W3C HTML and CSS validators (0 errors), a layout matrix at 4 widths, and a 15-item interaction checklist including edge cases (blocked storage, invalid email, markup in input). |
-| **H2**: correct HTML | Landmarks (`header`, `nav`, `main`, `section`, `aside`, `footer`), one `h1` with an ordered heading hierarchy, `aria-labelledby` on sections, `figure`/`blockquote`/`figcaption` for quotes, `dl` for stats, `fieldset` and a `label` for every form control, alt text on every image, and a skip link. |
-| **C2**: box model + units | `box-sizing: border-box` everywhere. Padding inside components, `gap` between them. `rem` for type and spacing, `clamp()` + `vw` for fluid headings and gutters, `ch` for line length, `fr`/`%` for tracks, `em` for button padding, `aspect-ratio` for image frames, `px` only for hairlines and the 28px grid-paper background. |
-| **C4**: grid + flexbox | Grid for page layouts: `auto-fit`/`minmax` card grids that reflow with no media queries, `grid-template-areas` to flip the asks layout, a counter-numbered list grid. Flexbox for one-dimensional rows (header, nav, buttons, form footer, stat items). |
 
 ## Content notes
 
